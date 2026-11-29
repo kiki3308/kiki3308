@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
+<title id="title">Kriti Singh — Data Analyst and Economics Researcher</title>
+<desc id="desc">A dark banner with bar chart and trend line motifs and a title about data analysis, economics research, Python, SQL and AI.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#1a1740"/><stop offset="1" stop-color="#2a1245"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#f472b6" stop-opacity=".28"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1400" height="360" rx="26" fill="url(#bg)"/>
+<circle cx="1160" cy="120" r="280" fill="url(#glow)"/>
+<g fill="#38bdf8" fill-opacity=".55">
+  <rect x="960" y="230" width="38" height="70" rx="5"/><rect x="1015" y="190" width="38" height="110" rx="5"/>
+  <rect x="1070" y="210" width="38" height="90" rx="5"/><rect x="1125" y="150" width="38" height="150" rx="5"/>
+  <rect x="1180" y="120" width="38" height="180" rx="5"/><rect x="1235" y="85" width="38" height="215" rx="5"/>
+</g>
+<polyline points="979,205 1034,160 1089,182 1144,112 1199,84 1254,50" fill="none" stroke="#f472b6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#f472b6"><circle cx="979" cy="205" r="7"/><circle cx="1034" cy="160" r="7"/><circle cx="1089" cy="182" r="7"/><circle cx="1144" cy="112" r="7"/><circle cx="1199" cy="84" r="7"/><circle cx="1254" cy="50" r="7"/></g>
+<line x1="940" y1="300" x2="1300" y2="300" stroke="#94a3b8" stroke-opacity=".5" stroke-width="2"/>
+<text x="76" y="125" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" letter-spacing="5">DATA ANALYTICS  ·  ECONOMICS  ·  AI</text>
+<text x="72" y="205" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="750" font-size="68">Kriti Singh</text>
+<rect x="76" y="232" width="420" height="4" rx="2" fill="url(#accent)"/>
+<text x="76" y="278" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25">Python  |  SQL  |  Data Pipelines  |  Visualization</text>
+<text x="76" y="318" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="2">ASK × PREPARE × PROCESS × ANALYZE × SHARE × ACT</text>
+</svg>
